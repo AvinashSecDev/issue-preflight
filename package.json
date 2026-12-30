@@ -1,0 +1,23 @@
+{
+  "name": "issue-preflight",
+  "description": "Prepare, redact and verify developer reports with a local SQLite workspace.",
+  "version": "2.0.0",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "report": "node cli.mjs"
+  },
+  "bin": {
+    "issue-preflight": "./cli.mjs"
+  },
+  "homepage": "https://avinashsecdev.github.io/issue-preflight/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AvinashSecDev/issue-preflight.git"
+  }
+}
