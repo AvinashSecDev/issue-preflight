@@ -1,0 +1,9 @@
+{
+  "summary": "Export fails for filenames with spaces",
+  "steps": "1. Open Export\n2. Enter my report\n3. Save",
+  "expected": "File downloads",
+  "actual": "Error message",
+  "environment": "Example app 1.0, Windows 11",
+  "logs": "Error: export failed\npassword=fake-example\nuser@example.test\nHost: internal-demo.example",
+  "privateTerms": ["internal-demo.example"]
+}
